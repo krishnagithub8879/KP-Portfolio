@@ -1,2 +1,0 @@
-/* The new studio portrait has no guide marks, so it can use a natural crop. */
-.portrait img { object-position: center top; transform: none; filter: saturate(.92) contrast(1.02); }
