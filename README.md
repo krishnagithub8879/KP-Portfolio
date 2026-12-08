@@ -2,6 +2,10 @@
 
 A responsive personal portfolio for **Krishna Prajapati**, a full-stack web developer and Computer Engineering student based in Mumbai, India.
 
+## Live Demo
+
+Visit the live portfolio: [https://krishnagithub8879.github.io/KP-Portfolio/](https://krishnagithub8879.github.io/KP-Portfolio/)
+
 ## Overview
 
 The portfolio presents Krishna's profile, projects, technical skills, education, and contact information in a modern single-page layout.
