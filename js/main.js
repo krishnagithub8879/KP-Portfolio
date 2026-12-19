@@ -6,7 +6,12 @@ const projects = [
 const projectGrid=document.querySelector('#project-grid');
 const tagMarkup=tags=>tags.map(tag=>`<span>${tag}</span>`).join('');
 const projectMarkup=project=>`<article class="project-card glass-card" data-category="${project.category}"><div class="project-thumb ${project.featured?'thumb-jalsetu':'thumb-progress'}"><span>${project.featured?'JALSETU':'IN PROGRESS'}</span><small>${project.featured?'SDG 06 · MERN STACK':'FULL-STACK DEVELOPMENT'}</small></div><div class="project-body"><div class="project-meta">${project.meta}</div><h3>${project.title}</h3><p>${project.description}</p><div class="tag-list">${tagMarkup(project.tags)}</div>${project.featured?`<div class="project-actions"><a class="button button-outline" href="${project.githubUrl}" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a><a class="button button-gradient" href="${project.liveUrl}" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">↗</span></a></div>`:''}</div></article>`;
-function renderProjects(filter='Web Application'){projectGrid.innerHTML=projects.filter(project=>project.category===filter).map(projectMarkup).join('');}
+function renderProjects(filter='Web Application'){
+  const visibleProjects=projects.filter(project=>project.category===filter);
+  projectGrid.classList.toggle('single-project',visibleProjects.length===1);
+  projectGrid.classList.toggle('empty-projects',visibleProjects.length===0);
+  projectGrid.innerHTML=visibleProjects.length?visibleProjects.map(projectMarkup).join(''):'<div class="empty-state"><strong>More projects coming soon</strong><span>New full-stack case studies, source code, and demos will appear here.</span></div>';
+}
 
 const filterButtons=[...document.querySelectorAll('.filter-pill')];
 filterButtons.forEach(button=>button.addEventListener('click',()=>{filterButtons.forEach(item=>{const active=item===button;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));});renderProjects(button.dataset.filter);}));
