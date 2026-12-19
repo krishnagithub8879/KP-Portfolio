@@ -19,7 +19,8 @@ Open `js/main.js` and add an object to the `projects` array:
 ```js
 {
   title: 'Project name',
-  label: 'PROJECT / STACK',
+  category: 'Web Application',
+  meta: 'WEB APPLICATION',
   description: 'One concise sentence about the project.',
   tags: ['HTML', 'CSS', 'JavaScript'],
   liveUrl: 'https://example.com',
@@ -28,7 +29,7 @@ Open `js/main.js` and add an object to the `projects` array:
 }
 ```
 
-Set `featured: true` only for the project you want to show with the JalSetu-style visual treatment. Cards render from this array automatically.
+Set `featured: true` only for the project you want to show with the JalSetu-style visual treatment. Cards render from this array automatically. Use either `Web Application` or `Learning / In progress` for `category` so the filter tabs include the project.
 
 ## Deploy with GitHub Pages
 
@@ -38,7 +39,25 @@ Set `featured: true` only for the project you want to show with the JalSetu-styl
 4. Select **main** and the **/(root)** folder, then click **Save**.
 5. Wait for deployment to finish. The Pages URL appears in Settings → Pages.
 
-The form uses a validated `mailto:` fallback, so it works on a static host without a backend. For production submissions, replace it with a Formspree endpoint.
+## Formspree setup
+
+The form currently uses `https://formspree.io/f/your-form-id` as a safe placeholder. Create a Formspree form, then replace that URL in the `action` attribute of `#contact-form` in `index.html`. Until then, the form validates the fields and opens a pre-filled email to `prajapatikrishna435@gmail.com`.
+
+## Design decisions
+
+- Deep navy-black surfaces, blue–cyan–mint gradients, and restrained glass cards create the new developer-focused visual language.
+- Sora is reserved for large headings and Inter for readable body copy; JetBrains Mono handles labels and controls.
+- The portrait ring, low-opacity glow orbs, and floating technology badges add depth without introducing heavy libraries.
+- Project content remains data-driven in JavaScript, while JalSetu remains available as static HTML for no-JavaScript visitors.
+- Reduced-motion support, semantic landmarks, visible focus states, and labelled form controls are retained.
+
+## GitHub Pages commands
+
+```bash
+git add index.html css/style.css js/main.js README.md assets/
+git commit -m "Redesign portfolio with navy glassmorphism UI"
+git push origin main
+```
 
 ## Suggested next improvements
 
