@@ -56,3 +56,22 @@ body{font-size:16px}
 .form-message{font-size:12px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:640px){.hero{padding-top:108px}.single-project .project-card{display:block}.single-project .project-thumb{height:auto;min-height:205px}.nav-link{font-size:14px}}
+
+/* Final layout and accessibility fixes */
+.hero{padding-top:calc(78px + 48px)}
+.hero-copy h1,.section-title,.about-copy h3,.project-body h3{letter-spacing:-.01em}
+.project-thumb{position:relative;isolation:isolate;overflow:hidden}
+.project-thumb img{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .3s ease}
+.project-card:hover .project-thumb img{transform:scale(1.04)}
+.project-thumb::before{position:absolute;z-index:0;content:"";inset:0;background:linear-gradient(145deg,rgba(5,11,22,.2),rgba(5,11,22,.8))}
+.project-thumb>span,.project-thumb>small{position:relative;z-index:1}
+.project-thumb img.is-missing{display:none}
+.contact-card{max-width:720px;border:1px solid var(--line-bright);border-radius:24px;background:var(--surface);box-shadow:0 18px 55px rgba(22,213,255,.13)}
+.about-grid{align-items:center}
+.about-photo{align-self:center}
+.nav-link,.button,.filter-pill,.eyebrow,.section-kicker,.status-chip,.project-meta,.tag-list span,.project-thumb small,.form-row label,.form-message{font-size:12px}
+.skill-row strong{font-size:15px}
+.project-body p,body{font-size:16px}
+.tech-badge,.icon-button{font-size:12px}
+.footer-links{font-size:14px}
+@media(max-width:640px){.hero{padding-top:calc(68px + 48px)}}
