@@ -1,6 +1,6 @@
 const projects = [
   {title:'JalSetu',label:'FEATURED PROJECT / MERN STACK',description:'A citizen water-issue reporting and tracking platform that lets residents submit reports and follow their progress from Reported to In Progress and Resolved.',tags:['React','Node.js','Express.js','MongoDB'],liveUrl:'https://jalsetu-kohl.vercel.app',githubUrl:'https://github.com/krishnagithub8879/Jalsetu',featured:true},
-  {title:'Currently building my portfolio',label:'PROJECTS IN PROGRESS',description:"I'm working on projects that demonstrate my full-stack development skills. Real project case studies, source code, and live links will be added here as they are ready.",tags:['MongoDB','Express.js','Node.js','Generative AI'],featured:false}
+  {title:'More projects coming soon',label:'PROJECTS IN PROGRESS',description:'I’m building and documenting more full-stack work. New project case studies, source code, and live links will be added here as they are ready.',tags:['MongoDB','Express.js','Node.js','Generative AI'],featured:false}
 ];
 
 const projectGrid=document.querySelector('#project-grid');

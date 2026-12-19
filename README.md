@@ -8,6 +8,10 @@ A responsive, single-page developer portfolio built with semantic HTML5, CSS3, a
 2. Open `index.html` directly in a browser, or serve the folder with any static server.
 3. Edit content in `index.html`, styles in `css/style.css`, and project data/interactions in `js/main.js`.
 
+## Add your resume
+
+Drop your PDF at `assets/Krishna-Prajapati-Resume.pdf`. The hero and navigation Resume links already point to that path and use the browser download behavior.
+
 ## Add a new project
 
 Open `js/main.js` and add an object to the `projects` array:
