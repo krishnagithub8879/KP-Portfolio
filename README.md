@@ -1,20 +1,72 @@
-# Krishna Prajapati Portfolio
+# Krishna Prajapati — Portfolio
 
-A responsive, single-page developer portfolio built with semantic HTML5, CSS3, and vanilla JavaScript. It deploys directly to GitHub Pages with no build step.
+Personal portfolio of Krishna Prajapati, a Full Stack Web Developer and Computer Engineering student based in Mumbai, India, open to internship opportunities.
+
+**Live site:** https://krishnagithub8879.github.io/KP-Portfolio/
+
+## Features
+
+- Responsive dark glassmorphism design for desktop, tablet, and mobile
+- Sticky navigation with active-section highlighting and a mobile menu
+- Data-driven project cards with category filter tabs
+- Featured project: **JalSetu**, a MERN-stack citizen water-issue reporting and tracking platform
+- Animated skill meters, scroll-reveal animations, and floating technology badges
+- Accessible semantic landmarks, skip link, labelled form controls, visible focus states, and reduced-motion support
+- Contact form with client-side validation, Formspree support, and a pre-filled email fallback
+- SEO and social metadata with canonical URL, Open Graph, and Twitter cards
+
+## Tech stack
+
+HTML5 · CSS3 · Vanilla JavaScript · GitHub Pages · Formspree
+
+No frameworks or build step are required. The site deploys directly from the repository.
+
+## Project structure
+
+```text
+.
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+├── assets/
+│   ├── favicon.svg
+│   ├── krishna-prajapati-studio-portrait.png
+│   ├── og-image.jpg
+│   ├── Krishna-Prajapati-Resume.pdf
+│   └── jalsetu-preview.webp
+└── README.md
+```
+
+`Krishna-Prajapati-Resume.pdf` and `jalsetu-preview.webp` are optional assets. The resume and JalSetu screenshot are not currently included in the repository.
 
 ## Local setup
 
 1. Clone or download this repository.
-2. Open `index.html` directly in a browser, or serve the folder with any static server.
-3. Edit content in `index.html`, styles in `css/style.css`, and project data/interactions in `js/main.js`.
+2. Open `index.html` directly in a browser, or serve the folder with a static server:
 
-## Add your resume
+   ```bash
+   python3 -m http.server 8000
+   ```
 
-Drop your PDF at `assets/Krishna-Prajapati-Resume.pdf`. The hero and navigation Resume links already point to that path and use the browser download behavior.
+3. Visit `http://localhost:8000`.
 
-## Add a new project
+Edit page content in `index.html`, styles in `css/style.css`, and project data and interactions in `js/main.js`.
 
-Open `js/main.js` and add an object to the `projects` array:
+## Customize
+
+### Add a resume
+
+Add `assets/Krishna-Prajapati-Resume.pdf`. The hero resume link points to that file and downloads it through the browser.
+
+### Add a JalSetu screenshot
+
+Add `assets/jalsetu-preview.webp`. The project card uses `object-fit: cover` and falls back to its navy gradient panel when the image is absent.
+
+### Add a project
+
+Add an object to the `projects` array in `js/main.js`:
 
 ```js
 {
@@ -29,40 +81,42 @@ Open `js/main.js` and add an object to the `projects` array:
 }
 ```
 
-Set `featured: true` only for the project you want to show with the JalSetu-style visual treatment. Cards render from this array automatically. Use either `Web Application` or `Learning / In progress` for `category` so the filter tabs include the project.
+Use `Web Application` or `Learning / In progress` for `category` to keep the project under an existing filter tab.
+
+### Connect the contact form
+
+The contact form uses `https://formspree.io/f/your-form-id` as a placeholder.
+
+1. Create a form at [formspree.io](https://formspree.io).
+2. Replace the placeholder in the `action` attribute of `#contact-form` in `index.html`.
+3. Test a submission from the deployed site.
+
+Until the endpoint is configured, the form validates its fields and opens a pre-filled email to `prajapatikrishna435@gmail.com`.
 
 ## Deploy with GitHub Pages
 
-1. Create a GitHub repository and push this folder to its `main` branch.
-2. Open the repository on GitHub and choose **Settings → Pages**.
+1. Push this repository to the `main` branch.
+2. Open the repository on GitHub and select **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select **main** and the **/(root)** folder, then click **Save**.
-5. Wait for deployment to finish. The Pages URL appears in Settings → Pages.
-
-## Formspree setup
-
-The form currently uses `https://formspree.io/f/your-form-id` as a safe placeholder. Create a Formspree form, then replace that URL in the `action` attribute of `#contact-form` in `index.html`. Until then, the form validates the fields and opens a pre-filled email to `prajapatikrishna435@gmail.com`.
-
-## Design decisions
-
-- Deep navy-black surfaces, blue–cyan–mint gradients, and restrained glass cards create the new developer-focused visual language.
-- Sora is reserved for large headings and Inter for readable body copy; JetBrains Mono handles labels and controls.
-- The portrait ring, low-opacity glow orbs, and floating technology badges add depth without introducing heavy libraries.
-- Project content remains data-driven in JavaScript, while JalSetu remains available as static HTML for no-JavaScript visitors.
-- Reduced-motion support, semantic landmarks, visible focus states, and labelled form controls are retained.
-
-## GitHub Pages commands
+4. Select `main` and `/ (root)`, then save.
+5. Wait for the deployment to finish. The Pages URL appears in the Pages settings.
 
 ```bash
 git add index.html css/style.css js/main.js README.md assets/
-git commit -m "Redesign portfolio with navy glassmorphism UI"
+git commit -m "Update portfolio"
 git push origin main
 ```
 
-## Suggested next improvements
+## Roadmap
 
-1. Add a downloadable, one-page resume PDF.
-2. Add a certifications section with verified certificate links.
-3. Add a dedicated project screenshot for each real project.
-4. Connect the form to Formspree or another serverless form provider.
-5. Add a dark/light theme toggle while preserving the current dark default.
+- [ ] Add a one-page resume PDF
+- [ ] Add project screenshots
+- [ ] Connect the contact form to Formspree
+- [ ] Add more project case studies
+- [ ] Add a certifications section with verified links
+
+## Contact
+
+- Email: [prajapatikrishna435@gmail.com](mailto:prajapatikrishna435@gmail.com)
+- GitHub: https://github.com/krishnagithub8879
+- LinkedIn: https://www.linkedin.com/in/krishna-prajapati-343852296
