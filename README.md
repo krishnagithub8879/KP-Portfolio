@@ -1,68 +1,45 @@
-# KP Portfolio
+# Krishna Prajapati Portfolio
 
-A responsive personal portfolio for **Krishna Prajapati**, a full-stack web developer and Computer Engineering student based in Mumbai, India.
+A responsive, single-page developer portfolio built with semantic HTML5, CSS3, and vanilla JavaScript. It deploys directly to GitHub Pages with no build step.
 
-## Live Demo
+## Local setup
 
-Visit the live portfolio: [https://krishnagithub8879.github.io/KP-Portfolio/](https://krishnagithub8879.github.io/KP-Portfolio/)
+1. Clone or download this repository.
+2. Open `index.html` directly in a browser, or serve the folder with any static server.
+3. Edit content in `index.html`, styles in `css/style.css`, and project data/interactions in `js/main.js`.
 
-## Overview
+## Add a new project
 
-The portfolio presents Krishna's profile, projects, technical skills, education, and contact information in a modern single-page layout.
+Open `js/main.js` and add an object to the `projects` array:
 
-## Features
-
-- Responsive desktop and mobile navigation
-- Hero, About, Projects, Skills, Education, and Contact sections
-- Scroll progress indicator
-- Active-section navigation highlighting
-- Scroll reveal animations
-- Interactive contact form validation
-- Accessible markup and navigation controls
-
-## Built With
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts
-
-## Project Structure
-
-```text
-KP-Portfolio/
-├── index.html                            # Main portfolio page
-├── styles.css                            # Layout, styling, and responsive design
-├── script.js                             # Navigation, scrolling, animations, and form behavior
-└── krishna-prajapati-studio-portrait.png # Profile portrait
+```js
+{
+  title: 'Project name',
+  label: 'PROJECT / STACK',
+  description: 'One concise sentence about the project.',
+  tags: ['HTML', 'CSS', 'JavaScript'],
+  liveUrl: 'https://example.com',
+  githubUrl: 'https://github.com/username/repository',
+  featured: false
+}
 ```
 
-## Run Locally
+Set `featured: true` only for the project you want to show with the JalSetu-style visual treatment. Cards render from this array automatically.
 
-No build tools or dependencies are required.
+## Deploy with GitHub Pages
 
-1. Clone the repository:
+1. Create a GitHub repository and push this folder to its `main` branch.
+2. Open the repository on GitHub and choose **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select **main** and the **/(root)** folder, then click **Save**.
+5. Wait for deployment to finish. The Pages URL appears in Settings → Pages.
 
-   ```bash
-   git clone https://github.com/krishnagithub8879/KP-Portfolio.git
-   ```
+The form uses a validated `mailto:` fallback, so it works on a static host without a backend. For production submissions, replace it with a Formspree endpoint.
 
-2. Open the project directory:
+## Suggested next improvements
 
-   ```bash
-   cd KP-Portfolio
-   ```
-
-3. Open `index.html` in a browser, or run a local server:
-
-   ```bash
-   python3 -m http.server 8000
-   ```
-
-4. Visit `http://localhost:8000`.
-
-## Author
-
-**Krishna Prajapati**  
-Full-Stack Web Developer  
-Mumbai, Maharashtra, India
+1. Add a downloadable, one-page resume PDF.
+2. Add a certifications section with verified certificate links.
+3. Add a dedicated project screenshot for each real project.
+4. Connect the form to Formspree or another serverless form provider.
+5. Add a dark/light theme toggle while preserving the current dark default.
