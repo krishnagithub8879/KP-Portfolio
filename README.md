@@ -39,7 +39,7 @@ No frameworks or build step are required. The site deploys directly from the rep
 └── README.md
 ```
 
-`Krishna-Prajapati-Resume.pdf` and `jalsetu-preview.webp` are optional assets. The resume and JalSetu screenshot are not currently included in the repository.
+`Krishna-Prajapati-Resume.pdf` is included in the repository. `jalsetu-preview.webp` remains optional; the JalSetu card falls back to its gradient panel when the screenshot is absent.
 
 ## Local setup
 
@@ -109,7 +109,7 @@ git push origin main
 
 ## Roadmap
 
-- [ ] Add a one-page resume PDF
+- [x] Add a one-page resume PDF
 - [ ] Add project screenshots
 - [ ] Connect the contact form to Formspree
 - [ ] Add more project case studies
